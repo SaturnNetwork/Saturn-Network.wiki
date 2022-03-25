@@ -3,7 +3,12 @@
 </p>
 
 # Contents
-- Coming soon
+- Index
+- Home
+- Network
+- Legal / Informational
+- Archive
 
 
 ### What is this?
+This wiki is information about Saturn Network that's easily accessible without needing to join the discord.
