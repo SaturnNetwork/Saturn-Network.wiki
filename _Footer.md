@@ -1,1 +1,1 @@
-**Saturn Network LLC** | [Github](https://github.com/SaturnNetwork) | [Website](https://website-landing.skidlunaa.repl.co/) | [Discord](https://discord.gg/6RawDkyq5D)
+ <img height="19" src="https://avatars.githubusercontent.com/u/100014832?s=200&v=4"> **Saturn Network LLC** | [Github](https://github.com/SaturnNetwork) | [Website](https://website-landing.skidlunaa.repl.co/) | [Discord](https://discord.gg/6RawDkyq5D)
