@@ -17,7 +17,7 @@
     * [Our Team](https://github.com/SaturnNetwork/Saturn-Network/wiki/About-Us#our-team)
     * [History](https://github.com/SaturnNetwork/Saturn-Network/wiki/About-Us#history)
 * [Companies](https://github.com/SaturnNetwork/Saturn-Network/wiki/Companies)
-    * [Archive]()
+    * [Archive](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies)
 * [Projects](https://github.com/SaturnNetwork/Saturn-Network/wiki/Projects)
 
 ## Legal / Informational
@@ -35,12 +35,10 @@
    * [Waivers](https://github.com/SaturnNetwork/Saturn-Network/wiki/Legal2#waivers)
 
 ## Archive
-* [Saturn Network LLC]()
-     * [Saturn Security]()
-     * [SaturnVPN]()
-     * [Prestige Network]()
-     * [Lunar Network]()
-     * [Lunar Security]()
-     * [LunaNetwork]()
-     * [LunaVPN]()
+* [Saturn Network LLC](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies)
+     * [Saturn Security](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies/Saturn%20Security)
+     * [Prestige Network](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies/Prestige%20Network)
+     * [Lunar Network](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies/Lunar%20Network)
+     * [Lunar Security](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies/Lunar%20Security)
+     * [GumSec](https://github.com/SaturnNetwork/Saturn-Network/tree/main/Companies/Gum%20Security)
 
